@@ -1,0 +1,11 @@
+[phses.setup]
+nixPkgs = ["bun"]
+
+[phses.install]
+cmds = ["bun install"]
+
+[phase.build]
+cmds = []
+
+[start]
+cmds = "bun run start"
